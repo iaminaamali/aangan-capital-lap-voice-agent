@@ -1,4 +1,5 @@
-3. Testing & Design Note – Aangan Capital LAP Voice Agent
+Testing & Design Note – Aangan Capital LAP Voice Agent
+   
 1. Situations & Edge Cases Planned For
 To ensure the agent acts like a natural, advisory human telecaller rather than a rigid form, the system prompt was designed to handle the following scenarios:
 - Out-of-Order & Multi-Detail Answers: Tracks all 8 data points (splitting Occupation and Income Mode) independently so if a caller provides multiple answers in one sentence, the agent logs them and only asks for the next missing item.
